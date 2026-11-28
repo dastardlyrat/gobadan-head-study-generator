@@ -20,6 +20,26 @@ The forensic studies record source coordinates, observations, and uncertainties.
 
 If your chat cannot open ZIPs, unzip it and upload the README, `continuation/generic_gobadan_progressive.json`, and the two PNGs from `generic-heads/`.
 
+### Other things to ask the LLM
+
+Upload the same ZIP once. Then paste whichever request matches what you want to do.
+
+**Explore the original studies**
+
+> Show me the available Gobadan studies in the archive and help me choose one to look at. For the one I choose, tell me what the drawing shows, what the notes infer, and what remains uncertain. Name the source record so I can find it again.
+
+**Compare two heads or expressions**
+
+> Compare the two reference heads, or the two source studies I name. Explain what changes in the angle, silhouette, brow, ears, jaw, and expression. Tell me which differences might come from the viewing angle. Identify any images you could not inspect.
+
+**Make a variation of a head**
+
+> Ask me which head to start from and which single feature I want to change. Keep the other design choices consistent. If you can generate images, make the variation. Otherwise, write an image-generation prompt for it.
+
+**Recover a drawing or head crop**
+
+> Help me recover a drawing from this archive. Ask me which study I want and whether I want the full drawing or just the head. If you can run the included decoder, check the payload and give me the resulting image as a download. If you cannot run it, say so and point me to the matching restoration command in the README. If the record has notes only, summarize those notes.
+
 ## Technical reference
 
 ### Compose a new head
