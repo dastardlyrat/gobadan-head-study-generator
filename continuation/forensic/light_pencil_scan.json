@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "source_name": "light_pencil_scan.jpg",
+  "head_study": {
+    "bounds_xyxy": [
+      388,
+      57,
+      726,
+      398
+    ],
+    "coordinate_system": "zero-based source pixels, exclusive max",
+    "landmarks": [
+      {
+        "id": "crown",
+        "source_xy": [
+          557,
+          66
+        ],
+        "crop_xy": [
+          169,
+          9
+        ],
+        "status": "approximate manual observation"
+      },
+      {
+        "id": "ear_tip_region",
+        "source_xy": [
+          409,
+          125
+        ],
+        "crop_xy": [
+          21,
+          68
+        ],
+        "status": "approximate manual observation"
+      },
+      {
+        "id": "eye_region",
+        "source_xy": [
+          595,
+          206
+        ],
+        "crop_xy": [
+          207,
+          149
+        ],
+        "status": "approximate manual observation"
+      },
+      {
+        "id": "chin",
+        "source_xy": [
+          639,
+          377
+        ],
+        "crop_xy": [
+          251,
+          320
+        ],
+        "status": "approximate manual observation"
+      }
+    ],
+    "observation": "Faint pencil figure with a rounded crown, small lateral points, recessed eyes and a narrow compressed mouth. Construction arcs remain visible.",
+    "uncertainty": "Unlabelled comparator. Light contours make the ear and cheek edges uncertain."
+  },
+  "source_dimensions_px": [
+    1117,
+    1536
+  ],
+  "availability": "Study notes and coordinates only. Faint unrelated page text is visible in the scan."
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "kind": "progressive_anatomical_study",
+  "subject": "generic Gobadan",
+  "representation": "Evidence-linked feature model for a new synthesis. Source pixels reconstruct the individual drawings. This model defines no unique pixel image or 3D mesh.",
+  "stages": [
+    {
+      "stage": 0,
+      "adds": "Evidence and subject scope",
+      "detail": "Seven named Gobadan-series source records with half_orc retained as comparator. Variants are separate observations. No lineage or same-individual inference."
+    },
+    {
+      "stage": 1,
+      "adds": "Base silhouette",
+      "features": [
+        {
+          "id": "ears",
+          "constraint": "Prominent lateral pointed ears when exposed. Orient with head pose and allow unequal visibility.",
+          "evidence": [
+            "greater_enraged",
+            "mounted",
+            "enraged",
+            "highborn_enraged",
+            "gobos"
+          ]
+        },
+        {
+          "id": "face_mass",
+          "constraint": "Group forehead, cheek and jaw into a readable angled mass. Allow compact and strongly projected variants.",
+          "evidence": [
+            "gobos",
+            "mounted",
+            "highborn_enraged"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "adds": "Facial organization",
+      "features": [
+        {
+          "id": "brow_eye",
+          "constraint": "Brow overhang and narrow eye placement are useful anchors. Blank ink openings do not establish iris color.",
+          "evidence": [
+            "greater_enraged",
+            "enraged",
+            "highborn_enraged",
+            "gobos"
+          ]
+        },
+        {
+          "id": "oral_frame",
+          "constraint": "Retain tooth-bearing jaw with an irregular silhouette. Preserve tooth direction where explicit, leaving exact count open.",
+          "evidence": [
+            "greater_enraged",
+            "enraged",
+            "highborn_enraged",
+            "gobos"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "adds": "Expression and variants",
+      "options": {
+        "narrow_mouth": [
+          "gobos",
+          "mounted"
+        ],
+        "vertical_roar": [
+          "enraged",
+          "highborn_enraged"
+        ],
+        "broad_forward_roar": [
+          "greater_enraged"
+        ],
+        "headgear_overrides": [
+          "armor",
+          "guard"
+        ]
+      },
+      "rule": "Select expression and equipment independently. Keep helmet, cap loop, and any crown point as variant-level options."
+    },
+    {
+      "stage": 4,
+      "adds": "Surface and rendering constraints",
+      "detail": "Treat line weight and hatch density as drawing evidence. Use dark cavity against light tooth marks where visible. No established skin color or material from the monochrome sketches. Blue trace marks stay in source rasters."
+    }
+  ],
+  "unknown": {
+    "rear_anatomy": null,
+    "metric_dimensions": null,
+    "default_skin_color": null,
+    "tooth_count": null,
+    "crown_peak_material": null,
+    "shared_age_or_lineage": null
+  },
+  "source_index": {
+    "half_orc": "forensic/half_orc.json",
+    "greater_enraged": "forensic/greater_enraged.json",
+    "armor": "forensic/armor.json",
+    "guard": "forensic/guard.json",
+    "mounted": "forensic/mounted.json",
+    "enraged": "forensic/enraged.json",
+    "highborn_enraged": "forensic/highborn_enraged.json",
+    "gobos": "forensic/gobos.json"
+  },
+  "attribution": {
+    "original_artwork_and_character_design": "Maufus",
+    "study_method": "AI-assisted analysis of the source drawings"
+  }
+}

@@ -1,0 +1,17 @@
+forensic/half_orc.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/greater_enraged.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/armor.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/guard.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/mounted.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/enraged.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/highborn_enraged.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/gobos.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/urhrir.json: stripped 2 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/annotated_crouch.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/paired_scan.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/light_pencil_scan.json: pixel payloads held for review because of page text.
+forensic/profile_scan.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/drunk_gobadan.json: stripped 1 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+forensic/orahan_noble.json: stripped 2 JPEG metadata segments and 0 trailing bytes. RGB verified identical.
+Generic head 1: stripped PNG chunks ['deBG'] and 0 trailing bytes. Pixels verified identical.
+Generic head 2: stripped PNG chunks ['deBG'] and 0 trailing bytes. Pixels verified identical.
