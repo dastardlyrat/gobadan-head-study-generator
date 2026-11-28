@@ -8,7 +8,19 @@ Original artwork and Gobadan character design by **Maufus**. The generic heads a
 
 The forensic studies record source coordinates, observations, and uncertainties. A progressive JSON description collects shared features and variants for composing new Gobadan heads.
 
-## How to use the studies
+## Start here
+
+1. On this GitHub page, select **Code → Download ZIP**.
+2. Upload the ZIP as-is to an LLM chat that can read ZIP attachments.
+3. Paste this prompt:
+
+> Open the attached Gobadan Head Study Generator archive. Read the README and progressive Gobadan description, then look at the two reference illustrations if you can view them. Ask me which head angle, expression, and drawing style I want. Use my answers to create a new Gobadan head if you can generate images. Otherwise, give me a ready-to-paste image-generation prompt. Use Maufus’s original Gobadan designs as the source reference. Keep details the studies leave unresolved open unless I choose them. Tell me if you cannot open the archive or view its images.
+
+4. Answer the questions and review the result. To refine it, ask for one change at a time, such as “keep the head angle and brow, but make the mouth less open.”
+
+If your chat cannot open ZIPs, unzip it and upload the README, `continuation/generic_gobadan_progressive.json`, and the two PNGs from `generic-heads/`.
+
+## Technical reference
 
 ### Compose a new head
 
