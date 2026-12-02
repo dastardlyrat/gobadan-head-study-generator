@@ -1,5 +1,7 @@
 # Gobadan Head Study Generator
 
+**Public discovery:** [Research directory](https://dastardlyrat.github.io/research.html) · [Machine index](https://dastardlyrat.github.io/machine.html) · [Component map](https://dastardlyrat.github.io/repositories/gobadan-head-study-generator/index.json). Reference-only navigation; no execution or production authority.
+
 Original artwork and Gobadan character design by **Maufus**. The generic heads and forensic studies were developed with AI assistance from the source drawings.
 
 | Three-quarter study | Near-frontal study |
